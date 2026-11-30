@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>TikTok Week Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Noto+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: one phone-first column. The latest TikTok caption and one big Copy button, nothing else to hunt for. */
+:root {
+  --bg: #f4f5f7; --card: #ffffff; --fg: #1d2330; --muted: #5d6677; --line: #dde1e8;
+  --accent: #2b4c7e; --accent-fg: #ffffff; --ok: #2f7a4b;
+  --display: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans", system-ui, sans-serif;
+  --body: "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12151c; --card: #1b2029; --fg: #e7eaf0; --muted: #9aa3b4; --line: #2c3340;
+  --accent: #7fa3d9; --accent-fg: #0f1520; --ok: #6cc28f; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12151c; --card: #1b2029; --fg: #e7eaf0; --muted: #9aa3b4; --line: #2c3340;
+  --accent: #7fa3d9; --accent-fg: #0f1520; --ok: #6cc28f; color-scheme: dark }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.55; }
+main { max-width: 560px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 40px; display: grid; gap: 16px; }
+.brand { font-family: var(--display); font-weight: 700; letter-spacing: .12em; font-size: .8rem; color: var(--muted); margin: 0; }
+h1 { font-family: var(--display); font-weight: 700; font-size: 1.5rem; margin: 0; text-wrap: balance; }
+.meta { margin: 0; color: var(--muted); font-size: .9rem; }
+pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: 1rem/1.55 var(--body); background: var(--card);
+  border: 1px solid var(--line); border-radius: 12px; padding: 16px; user-select: all; min-width: 0; }
+#copy { font: 600 1.15rem var(--body); background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 12px;
+  padding: 16px; width: 100%; cursor: pointer; }
+#copy.done { background: var(--ok); }
+#copy:focus-visible, pre:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.steps { margin: 0; color: var(--muted); font-size: .95rem; }
+
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 18px}
+.day h2{font-family:var(--display);font-size:20px;margin:0 0 2px}
+.when{color:var(--muted);margin:0 0 12px;font-size:14px}
+.day video{width:100%;max-width:320px;aspect-ratio:9/16;background:#000;border-radius:10px;display:block;margin:0 0 10px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.row a,.row button{flex:1 1 140px;text-align:center;font:600 15px var(--body);padding:12px;border-radius:10px;border:1px solid var(--accent);cursor:pointer;text-decoration:none}
+.row button{background:var(--accent);color:var(--accent-fg)}
+.row a{background:transparent;color:var(--accent)}
+.row button.done{background:var(--ok);border-color:var(--ok)}
+.day pre{white-space:pre-wrap;word-wrap:break-word;font:14px/1.5 var(--body);background:var(--bg);border-radius:10px;padding:12px;margin:0}
+.intro{color:var(--muted)}
+</style></head><body>
+<main>
+<p class="brand">NIHOMBASHI</p>
+<h1>TikTok plan, 1 to 7 Dec</h1>
+<p class="intro">One video a day at 8 PM Singapore time. Instagram and Facebook are already scheduled in Buffer for the same times. For each day: save the video, copy the caption, then schedule it in TikTok Shop Seller Center with the product link.</p>
+<section class="day"><h2>Tue 1 Dec · Toothpaste squeezer</h2><p class="when">8:00 PM SGT</p>
+<video src="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/toothpaste-squeezer-vertical.mp4" controls playsinline preload="metadata"></video>
+<div class="row"><button type="button" data-cap="c0">Copy caption</button><a href="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/toothpaste-squeezer-vertical.mp4" download>Open / save video</a></div>
+<pre id="c0">Always fighting the tube for the last bit of toothpaste? 🪥
+
+This magnetic squeezer clips onto the end of the tube. Turn the handle and it rolls the tube up as you go, pushing every bit of paste to the front.
+
+A metal plate with 3M VHB adhesive sticks to the bathroom wall, no drilling. Let it set for 24 hours, then the squeezer snaps on by magnet and the tube hangs upside down, ready to use. Works with face wash and cleanser tubes too. For smooth, flat surfaces only. 6.5 x 3.8 x 2.8 cm, white.
+
+Tap the link in the video to get yours from our TikTok Shop.
+
+#ToothpasteSqueezer #BathroomOrganization #BathroomHacks #HomeHacks #SingaporeHome</pre></section>
+<section class="day"><h2>Wed 2 Dec · Cartoon bath mat</h2><p class="when">8:00 PM SGT</p>
+<video src="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/bath-mat-vertical.mp4" controls playsinline preload="metadata"></video>
+<div class="row"><button type="button" data-cap="c1">Copy caption</button><a href="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/bath-mat-vertical.mp4" download>Open / save video</a></div>
+<pre id="c1">Wet shower floor + little feet = one slip away from tears? 🛁
+
+This 80 x 50 cm cartoon shower mat has 112 suction cups underneath that grip smooth, flat floor tiles, and a matte surface covered in raised dots for extra grip underfoot. The happy lion, bear and crocodile &quot;Lucky Day&quot; print makes bath time a lot more fun for kids, and grandparents will like the steadier footing too.
+
+Lay it flat on smooth tiles and press it down so the suction cups hold. Also comes in cat, rabbit, elephant and more designs.
+
+Tap the link in the video to get yours from our TikTok Shop.
+
+#ShowerMat #BathTime #KidsBathroom #AntiSlip #SingaporeHome</pre></section>
+<section class="day"><h2>Thu 3 Dec · Utensil rack</h2><p class="when">8:00 PM SGT</p>
+<video src="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/utensil-rack-vertical.mp4" controls playsinline preload="metadata"></video>
+<div class="row"><button type="button" data-cap="c2">Copy caption</button><a href="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/utensil-rack-vertical.mp4" download>Open / save video</a></div>
+<pre id="c2">Wet chopsticks with nowhere to dry? 🥢
+
+These hanging cutlery holders clip straight onto the rail of your dish rack, inside or outside, no tools needed. Pop in chopsticks, spoons and forks and they stand upright while they drip dry.
+
+Slots on all 4 sides and the base let water run out fast, and the deep basket stops utensils from tipping out. Lift it off any time to rinse clean. Comes as a set of 2 in white PP (dish rack not included).
+
+Tap the link in the video to get yours from our TikTok Shop.
+
+#CutleryHolder #DishRack #KitchenOrganizer #KitchenHacks #SingaporeHome</pre></section>
+<section class="day"><h2>Fri 4 Dec · Anti-dye laundry sheet</h2><p class="when">8:00 PM SGT</p>
+<video src="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/anti-dye-sheet-vertical.mp4" controls playsinline preload="metadata"></video>
+<div class="row"><button type="button" data-cap="c3">Copy caption</button><a href="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/anti-dye-sheet-vertical.mp4" download>Open / save video</a></div>
+<pre id="c3">Still washing whites and darks in separate loads? 🧺
+
+Toss a few anti-dye sheets into the drum with your mixed load. They absorb loose dye released in the wash water, which helps stop colours running onto your whites. Works at any water temperature. Single use, just throw away after washing.
+
+Use 1 to 2 sheets for a light load, 3 to 4 for a load of darks. 80 sheets in total (2 packs of 40).
+
+Tap the link in the video to get yours from our TikTok Shop.
+
+#LaundryHacks #ColourCatcher #LaundryDay #CleanHome #SingaporeHome</pre></section>
+<section class="day"><h2>Sat 5 Dec · Kitchen towel</h2><p class="when">8:00 PM SGT</p>
+<video src="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/kitchen-towel-vertical.mp4" controls playsinline preload="metadata"></video>
+<div class="row"><button type="button" data-cap="c4">Copy caption</button><a href="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/kitchen-towel-vertical.mp4" download>Open / save video</a></div>
+<pre id="c4">Greasy counter, oily plate, water spots on the tap? One wipe does it. 🧽
+
+These fish-scale cleaning cloths have a textured anti-grease weave that lifts oil and stains, and the thick 260gsm cloth soaks up water fast. They wipe glass, mirrors and car windows without smearing, then rinse clean for the next job.
+
+Great for kitchen counters, stoves, sinks, dishes, windows and the car.
+5pcs (30 x 30 cm, mixed 5 colours) or 3pcs (40 x 60 cm, mixed 3 colours). Colours are mixed and can&#x27;t be chosen.
+
+Tap the link in the video to get yours from our TikTok Shop.
+
+#CleaningHacks #KitchenCleaning #CleaningCloth #HomeCleaning #SingaporeHome</pre></section>
+<section class="day"><h2>Sun 6 Dec · Bra wash bag</h2><p class="when">8:00 PM SGT</p>
+<video src="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/bra-wash-bag-vertical.mp4" controls playsinline preload="metadata"></video>
+<div class="row"><button type="button" data-cap="c5">Copy caption</button><a href="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/bra-wash-bag-vertical.mp4" download>Open / save video</a></div>
+<pre id="c5">Lingerie coming out of the wash tangled, stretched or out of shape? 👙
+
+Pop your delicates into this round mesh wash bag, zip it up and toss it into the machine. The support panel helps bras and lingerie keep their shape, and the 3-layer sandwich mesh lets water flow through. Great for bras, lingerie, stockings, socks and other delicates.
+
+Choose from plain colours or cute prints like alpaca, elephant and owl.
+
+Tap the link in the video to get yours from our TikTok Shop.
+
+#LaundryHacks #LingerieCare #LaundryDay #DelicatesCare #SingaporeHome</pre></section>
+<section class="day"><h2>Mon 7 Dec · 3-in-1 brush</h2><p class="when">8:00 PM SGT</p>
+<video src="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/3in1-brush-vertical.mp4" controls playsinline preload="metadata"></video>
+<div class="row"><button type="button" data-cap="c6">Copy caption</button><a href="https://pub-58392fc054b74ae88f89da8bde7602e0.r2.dev/nihombashi-video/3in1-brush-vertical.mp4" download>Open / save video</a></div>
+<pre id="c6">Bottle lids still smell even after washing? The gunk hides in the grooves a sponge can&#x27;t reach. 🧽
+
+This little 3-in-1 brush has a flat brush for lid rims and grooves, a spiral brush for cup mouths and small holes, and a fold-out scraper that lifts seal rings out so you can clean underneath.
+
+Great for tumbler and water bottle lids, thermos seal rings, baby bottle parts and sink strainers. Rinse it and hang it up to dry by the hole in the handle. 13 x 2.3 cm, white handle with grey bristles.
+
+Tap the link in the video to get yours from our TikTok Shop.
+
+#CleaningHacks #KitchenHacks #BottleCleaning #CleanWithMe #SingaporeHome</pre></section>
+</main>
+<script>
+document.querySelectorAll("button[data-cap]").forEach(b=>b.addEventListener("click",async()=>{
+  const el=document.getElementById(b.dataset.cap); let ok=false;
+  try{await navigator.clipboard.writeText(el.textContent);ok=true}catch(err){
+    const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);
+    try{ok=document.execCommand("copy")}catch(e2){}}
+  b.textContent=ok?"Copied ✓":"Selected, tap Copy";b.classList.toggle("done",ok);
+  setTimeout(()=>{b.textContent="Copy caption";b.classList.remove("done")},2500);
+}));
+</script>
+</body></html>
